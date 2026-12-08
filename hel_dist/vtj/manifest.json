@@ -1,0 +1,13 @@
+{
+  "protocol": "melt-vtj/1",
+  "package": "@melt-js/comps-vue3-cae",
+  "version": "2026.12.8-2",
+  "library": "MeltCompsVue3Cae",
+  "assetsLibrary": "MeltCompsVue3CaeMaterial",
+  "components": [
+    "CaeAnalysisPanel"
+  ],
+  "material": "09aa0f605c9adace/material.js",
+  "hel": "09aa0f605c9adace/hel.js",
+  "umd": "09aa0f605c9adace/umd.js"
+}
